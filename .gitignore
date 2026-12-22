@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pyc
+.DS_Store
+data/audio/
+bee_features.csv
+*.wav
+*.mp3
